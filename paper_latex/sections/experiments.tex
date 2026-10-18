@@ -29,3 +29,10 @@ Section~\ref{sec:pw_arms} defines three Stage-3 arms that share the fine-tuned c
 \subsection{Five-Seed Replication}
 
 The 5-seed study regenerates the stratified DDI split, retrains all three stages, regenerates the 290 images with that seed's transform seed, and re-derives all metrics on that seed's test set. The Stage-1 baseline is retrained per seed so the reported standard deviation reflects the full pipeline rather than one fixed initialization.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=1.0\textwidth]{figures/proposed_model.png}
+  \caption{FairDerm --- Proposed Model \& Workflow. Three-stage pipeline: Stage 1 Baseline Pretraining on HAM10000, Stage 2 Fine-tuning on DDI with 60/20/20 split, Stage 3 Photometric augmentation with 29 dark melanoma source images $\times$ 10 transforms = 290 train-only images, SHA256 verified no leakage. Ablation study 0x/2x/5x/10x and class-imbalance arm study. Evaluation on DDI test 20\% with AUROC primary, 1000 bootstrap CI, 5-seed aggregation showing Dark 0.575$\rightarrow$0.604 $\Delta$+0.028 NS, gap unchanged --- photometric does not close gap.}
+  \label{fig:proposed_model}
+\end{figure}
