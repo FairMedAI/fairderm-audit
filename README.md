@@ -20,7 +20,7 @@ Seed-42 point estimates (Dark AUROC 0.547 → 0.481, paired delta −0.066, p=0.
 
 Recomputing the weight changes nothing; **balancing composition recovers Dark AUROC to 0.550** (at the fine-tuned level, 0.547). The apparent degradation is largely a **class-composition artifact**, not an augmentation effect.
 
-Because single-split estimates proved unstable, the full pipeline was repeated across **5 seeds (42–46)**, re-deriving the split, generated images, and class ratio per seed: mean Dark AUROC **0.575 ± 0.145** (fine-tuned) → **0.604 ± 0.152** (+generated), paired delta **+0.028 (95% seed-level CI [−0.001, 0.057], not significant)**; the Light–Dark gap is **unchanged (−0.081 → −0.083)**. Thresholds are selected by Youden's J per stage from validation predictions, are **not directly comparable across stages**, and should not be over-interpreted; **AUROC is the primary metric**. All experiments are **DDI-only — no external validation** was performed, so generalizability is not demonstrated.
+Because single-split estimates proved unstable, the full pipeline was repeated across **5 seeds (42–46)**, re-deriving the split, generated images, and class ratio per seed: mean Dark AUROC **0.575 ± 0.145** (fine-tuned) → **0.604 ± 0.152** (+generated), paired delta **+0.028 (95% seed-level CI [−0.001, 0.058], not significant)**; the Light–Dark gap is **unchanged (−0.081 → −0.083)**. Thresholds are selected by Youden's J per stage from validation predictions, are **not directly comparable across stages**, and should not be over-interpreted; **AUROC is the primary metric**. All experiments are **DDI-only — no external validation** was performed, so generalizability is not demonstrated.
 
 ---
 

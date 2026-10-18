@@ -76,6 +76,8 @@ EXPECTED_MULTISEED_SD = {
 # Per-seed dark_delta span quoted in Results/Discussion; seed-42 row value.
 EXPECTED_SEED42_DELTA = 0.0131
 
+EXPECTED_MULTISEED_CI = {"lo": -0.001, "hi": 0.058}
+
 
 def load(path):
     with open(path) as f:
@@ -167,6 +169,14 @@ def main():
                 print(f"SKIP multiseed SD {key}: not in aggregates")
                 continue
             check(abs(got - want) < TOL_MS, f"multiseed SD {key}", round(got, 4), want)
+        ci = agg.get("dark_delta", {}).get("ci95")
+        if ci is None:
+            print("SKIP multiseed dark_delta ci95: not in aggregates")
+        else:
+            for bound, want in EXPECTED_MULTISEED_CI.items():
+                idx = 0 if bound == "lo" else 1
+                check(abs(ci[idx] - want) < TOL_MS, f"multiseed dark_delta ci95 {bound}",
+                      round(ci[idx], 4), want)
         rows = {r["seed"]: r for r in ms.get("rows", [])}
         if 42 in rows:
             check(abs(rows[42]["dark_delta"] - EXPECTED_SEED42_DELTA) < TOL,
@@ -196,10 +206,16 @@ def main():
         if name.endswith(".tex"):
             with open(os.path.join(SECTIONS, name)) as f:
                 prose += f.read()
-    for stale in ("0.6620", "0.6340", "0.6400", "0.5900"):
+    readme_path = os.path.join(ROOT, "README.md")
+    if os.path.exists(readme_path):
+        with open(readme_path) as f:
+            prose += f.read()
+    for stale in ("0.6620", "0.6340", "0.6400", "0.5900",
+                  "-0.001,0.057", "-0.001, 0.057",
+                  "\u22120.001,0.057", "\u22120.001, 0.057"):
         if stale in prose:
             failures.append(f"stale rounded value {stale} in prose")
-            print(f"FAIL stale value {stale} appears in the manuscript prose")
+            print(f"FAIL stale value {stale!r} appears in the manuscript prose")
 
     print()
     if failures:

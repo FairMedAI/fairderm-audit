@@ -531,7 +531,7 @@ def write_table9_multiseed(summary):
         r"split, generated images, and class ratio re-derived per seed. Multi-seed "
         r"aggregation is primary; seed-42 tables are for completeness only and not "
         r"expected to coincide. Dark$-$Light gap is Dark AUROC $-$ Light AUROC. "
-        r"The paired-delta CI includes zero ($+0.028$, [-0.001,0.057]); gap sign flips "
+        r"The paired-delta CI includes zero ($+0.028$, [-0.001,0.058]); gap sign flips "
         r"across seeds. Between-seed variability exceeds between-stage effects.}",
         r"\end{table}",
     ]
