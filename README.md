@@ -53,11 +53,12 @@ FairDerm/
 │   ├── run_pos_weight_arms.py   # static / recomputed / symmetric arm study
 │   ├── compare_mps_repeat.py
 │   └── validate_synthetic.py
+├── FairDerm.pdf                 # Final paper (29 pp)
+├── FairDerm_Final_Paper.pdf     # Same final build
 ├── paper/
-│   ├── FAIRDERM.pdf             # Canonical paper (Rev 2, 22 pp)
-│   └── FairDerm_v2_Rev2.pdf     # Same build, versioned name
-├── FairDerm_Final_Paper.pdf     # Newest paper build (identical to paper/ copies)
-├── paper_latex/                 # LaTeX source for the Rev 2 paper
+│   ├── FAIRDERM.pdf             # Same final build
+│   └── FairDerm_v2_Rev2.pdf     # Same final build
+├── paper_latex/                 # LaTeX source for the manuscript
 │   ├── main.tex
 │   ├── references.bib
 │   ├── generate_tables.py       # Frozen JSON/CSV -> tables/*.tex
