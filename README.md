@@ -1,5 +1,7 @@
 # FairDerm: Evaluating the Limits of Photometric Augmentation for Skin-Tone Bias
 
+**Status:** Under Peer Review at Intelligence-Based Medicine, Elsevier (IBMED-S-26-01479) — Dec 11, 2026 | Previously CMPB-D-26-08933 Desk Reject Nov 2026
+
 Simple photometric augmentation from 29 dark melanomas (290 images) does **not** close the skin-tone performance gap — this is a **negative-result methodology study**, not evidence of an AI improvement.
 
 ---
