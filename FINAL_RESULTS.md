@@ -144,7 +144,7 @@ scripts/check_leakage.py   # Asserts no synthetic-test overlap
 
 ```bibtex
 @article{fairderm2026,
-  title={FairDerm: Evaluating and Mitigating Skin-Tone Bias in Melanoma Detection via Synthetic Augmentation},
+  title={FairDerm: Evaluating the Limits of Photometric Augmentation for Skin-Tone Fairness in Melanoma Detection},
   author={Gottimukkala, Shanmuka},
   year={2026}
 }

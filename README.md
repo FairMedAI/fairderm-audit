@@ -1,4 +1,4 @@
-# FairDerm: Evaluating the Limits of Photometric Augmentation for Skin-Tone Bias
+# FairDerm: Evaluating the Limits of Photometric Augmentation for Skin-Tone Fairness in Melanoma Detection
 
 **Status:** Under Peer Review at Intelligence-Based Medicine, Elsevier (IBMED-S-26-01479) — Dec 11, 2026 | Previously CMPB-D-26-08933 Desk Reject Nov 2026
 
@@ -169,7 +169,7 @@ pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
 
 ```bibtex
 @article{fairderm2026,
-  title={FairDerm: Evaluating the Limits of Photometric Augmentation for Skin-Tone Bias in Melanoma Detection},
+  title={FairDerm: Evaluating the Limits of Photometric Augmentation for Skin-Tone Fairness in Melanoma Detection},
   author={Gottimukkala, Shanmuka},
   year={2026},
   note={Working Paper #1, FairMed AI — leakage-free audit, SHA256 verified; negative-result study}

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-FairDerm: Evaluating and Mitigating Skin-Tone Bias in Melanoma Detection
+FairDerm: Evaluating the Limits of Photometric Augmentation for Skin-Tone Fairness in Melanoma Detection
 
 Local Mac-compatible version. Run individual stages via CLI:
     python fairderm.py --stage sanity       # verify imports, data, device, forward pass
